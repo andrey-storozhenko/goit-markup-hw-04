@@ -149,6 +149,7 @@ a {
   background-repeat: no-repeat;
   padding-top: 188px;
   padding-bottom: 188px;
+  background-position: center;
 }
 
 .button-order {
@@ -245,7 +246,7 @@ a {
 .team-p {
   text-align: center;
 }
-.team-section ul {
+.team-list {
   display: flex;
   gap: 24px;
 }
@@ -358,7 +359,6 @@ a {
 .links-list {
   display: flex;
   justify-content: center;
-  justify-content: space-between;
   gap: 24px;
 }
 
