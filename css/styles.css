@@ -426,7 +426,7 @@ a {
   display: flex;
   align-items: baseline;
 }
-.footer-links-list {
+.footer-list {
   display: flex;
   gap: 16px;
 }
